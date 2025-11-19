@@ -33,7 +33,7 @@
         @apply flex-1 text-left;
     }
     .link-title{
-        @apply text-xs text-yellow-color;
+        @apply text-xs text-white;
     }
 
 
