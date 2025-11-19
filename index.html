@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="dist/output.css">
+    <title>My page links</title>
+</head>
+<body class="custom-bg text-white min-h-screen flex justify-center items-center relative overflow-x-hidden font-press-start">
+    <div class="scanlines"></div>
+
+    <!-- Inimigos Space Invaders flutuantes -->
+    <div class="space-invader" style="top: 10%; left: 5%; animation-delay: 0s;"></div>
+    <div class="space-invader" style="top: 20%; left: 80%; animation-delay: 1s;"></div>
+    <div class="space-invader" style="top: 60%; left: 10%; animation-delay: 2s;"></div>
+    <div class="space-invader" style="top: 80%; left: 70%; animation-delay: 3s;"></div>
+
+    <div class="container flex flex-col items-center z-[1000]">
+        <div class="w-28 h-28 text-3xl mx-auto mb-5 bg-avatar rounded-full flex items-center justify-center text-yellow-color box-shadow-avatar animate-pulse-custom border-4 border-yellow-color overflow-hidden"><img class="w-full h-full object-cover" src="src/img/avatar-normal.jpg" alt="avatar">
+        </div>
+
+        <h1 class="shadow-primary text-yellow-color uppercase tracking-tight whitespace-nowrap text-base mb-2">&lt;/Miguel Jr&gt;</h1>
+        <p class="text-secondary-color text-[10px] mb-7">Desenvolvedor front-end</p>
+
+        <!-- Links -->
+        <div class="flex flex-col gap-4 mb-7 w-full md:max-w-[700px] px-4">
+            <!-- Portfólio -->
+            <a href="https://migueljrdev.github.io/arcade-portifolio/" class="link-item" id="portfolioLink">
+                <div class="link-icon">
+                    <i class="fas fa-briefcase"></i>
+                </div>
+                <div class="link-text">
+                    <div class="link-title">PORTFOLIO</div>
+                </div>
+                <div class="link-arrow">
+                    <i class="fas fa-chevron-right"></i>
+                </div>
+            </a>
+
+            <!-- LinkedIn -->
+            <a href="https://www.linkedin.com/in/miguel-jr-jpg/" class="link-item" id="linkedinLink">
+                <div class="link-icon">
+                    <i class="fab fa-linkedin"></i>
+                </div>
+                <div class="link-text">
+                    <div class="link-title">LINKEDIN</div>
+                </div>
+                <div class="link-arrow">
+                    <i class="fas fa-chevron-right"></i>
+                </div>
+            </a>
+
+            <!-- GitHub -->
+            <a href="https://github.com/migueljrdev" class="link-item" id="githubLink">
+                <div class="link-icon">
+                    <i class="fab fa-github"></i>
+                </div>
+                <div class="link-text">
+                    <div class="link-title">GITHUB</div>
+                </div>
+                <div class="link-arrow">
+                    <i class="fas fa-chevron-right"></i>
+                </div>
+            </a>
+
+            <!-- Email -->
+            <a href="mailto:conta.mjr@gmail.com" class="link-item" id="emailLink">
+                <div class="link-icon">
+                    <i class="fas fa-envelope"></i>
+                </div>
+                <div class="link-text">
+                    <div class="link-title">E-MAIL</div>
+                </div>
+                <div class="link-arrow">
+                    <i class="fas fa-chevron-right"></i>
+                </div>
+            </a>
+        </div>
+
+        <!-- Footer -->
+        <footer class="text-secondary-color text-[10px] mt-5 pt-5 w-full md:max-w-[700px] border-t-4 border-dashed border-t-roxo-light-color text-center">
+            <p>Desenvolvido por Miguel Jr</p>
+            <p>© 2025</p>
+        </footer>
+
+    </div>
+
+    
+</body>
+</html>
